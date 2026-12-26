@@ -1,60 +1,19 @@
-# Data files
-*.csv
-
-# Models - include these to make the app work right away
-!data/models/lineup_predictor/*.pkl
-
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
-env/
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
 *.egg-info/
-.installed.cfg
-*.egg
+.venv/
 venv/
-ENV/
+.pytest_cache/
+.ruff_cache/
 
-# Django
-*.log
-local_settings.py
-db.sqlite3
-db.sqlite3-journal
-media
-uploads/
+# Downloaded source data (re-created by `lineuplab update`)
+/data/
 
-# React
-node_modules/
-/frontend/build
+# Single-file build (re-created by `lineuplab bundle`)
+/dist/
+
+# System and editor files
 .DS_Store
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# IDE
 .idea/
 .vscode/
-*.swp
-*.swo
-
-# But keep the model files in the repository
-!data/models/lineup_predictor/model.pkl
-!data/models/lineup_predictor/scaler.pkl
-!data/models/lineup_predictor/feature_names.txt 

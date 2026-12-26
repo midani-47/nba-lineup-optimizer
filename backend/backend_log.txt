@@ -1,6 +1,0 @@
-Watching for file changes with StatReloader
-Not Found: /logo192.png
-[18/Mar/2025 13:46:52] "GET /logo192.png HTTP/1.1" 404 2592
-[18/Mar/2025 13:48:47] "OPTIONS /api/lineups/ HTTP/1.1" 200 0
-Bad Request: /api/lineups/
-[18/Mar/2025 13:48:47] "POST /api/lineups/ HTTP/1.1" 400 91
